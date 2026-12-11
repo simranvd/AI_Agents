@@ -1,8 +1,7 @@
 # LLM_Chatbot
 
-Bakery Chatbot is a chatbot for Sim's bakery (imaginary). 
-The bot helps you answer questions only related to bakery and also preservers the chat history.
-
+Bakery Chatbot is a LLM chatbot with chat history.
+Bakery Agent is a ReAct Agent with tools made using langGraph
 
 # Python setup
 step1: (create virtual env) python3.12 -m venv .venv

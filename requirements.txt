@@ -1,7 +1,11 @@
 pandas
+openpyxl
 numpy
 streamlit
 dotenv
 langchain
 langchain-core
 langchain-groq
+langchain-unstructured
+langgraph
+IPython
