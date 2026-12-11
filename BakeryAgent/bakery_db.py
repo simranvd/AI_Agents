@@ -7,7 +7,6 @@ SETUP = """
             name TEXT,
             category TEXT,
             price REAL,
-            eggless INTEGER,
             stock INTEGER
         );
     CREATE TABLE IF NOT EXISTS orders (
