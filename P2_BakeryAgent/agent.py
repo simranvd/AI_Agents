@@ -37,7 +37,7 @@ def placeOrder(item: str, quantity: int, ) -> str:
     if quantity<=0:
         return "quantity must be atleast 1"
     row = getProduct(item)
-    if not row:
+    if row is None:
         return f"Order failed: '{item}' is not on the menu."
     if row['stock'] < quantity:
         return f"Order failed: only {row['stock']} {row['name']}s in stock."
@@ -106,7 +106,8 @@ def buildGraph():
     builder.add_node("tools",ToolNode(TOOLS))
     builder.add_edge(START,"agent")
     builder.add_conditional_edges("agent",tools_condition)
-    builder.add_edge("tools",END)
+    builder.add_edge("tools", "agent") 
+    builder.add_edge("agent",END)
     graph = builder.compile(checkpointer=InMemorySaver())
     return graph
 
