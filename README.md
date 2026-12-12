@@ -1,7 +1,7 @@
 # LLM_Chatbot
 
 Bakery Chatbot is a LLM chatbot with chat history.
-Bakery Agent is a ReAct Agent with tools made using langGraph
+Bakery Agent is a ReAct agent implemented with native tool calling made using langGraph
 
 # Python setup
 step1: (create virtual env) python3.12 -m venv .venv
